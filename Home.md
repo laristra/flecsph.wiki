@@ -11,14 +11,14 @@ use specific SPH tricks (see below) and sensitive viscosity prescription.
 * [-] choice of viscosity prescriptions;
 * [*] shock tests in 2D and 3D.
  
-1. **Improved SPH**: simple and efficient improvements over standard SPH
+2. **Improved SPH**: simple and efficient improvements over standard SPH
 * [-] improved gradient estimators, e.g. linear-exact gradient;
-* [*] variety of kernels: quintic, Wendland, sinc etc.
+* [+] variety of kernels: quintic, Wendland, sinc etc.
 * [-] accurate moment-based density reconstruction.
 
-1. **Initial data generators**: Extremely important for a good particle simulation. In general, random
+3. **Initial data generators**: Extremely important for a good particle simulation. In general, random
 particle sprinkling won't work!
-* [*] uniform perturbed face-centered lattice in arbitrary dimensions;
+* [+] uniform perturbed face-centered lattice in arbitrary dimensions;
 * [*] single star;
 * [*] binary white dwarf;
 * [*] binary neutron star.
@@ -56,7 +56,7 @@ which are not 90'.
 
 1. **Simulation output**: We need to discuss and agree upon the best way to uniformly output SPH data: e.g., we need to have custom output of scalar / 1D / 2D  ASCII / HDF5, and 3D H5part formats. For example, it should be easy to turn on scalar reduction of energy / momentum / angular momentum and view output as an ASCII file.
 * [-] scalar output;
-* [-] 1D output: e.g., 1D cuts - SPH values along the x/y/z-axis;
+* [*] 1D output: e.g., 1D cuts - SPH values along the x/y/z-axis;
 * [-] same for 2D;
 * [*] 3D: H5part: full 3D output;
 * [-] checkpointing.
