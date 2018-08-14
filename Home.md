@@ -10,6 +10,7 @@ Below is a list of current development sub-topics in FleCSPH. (+), (-) and (*) m
    * [-] improved gradient estimators, e.g. linear-exact gradient;
    * [+] variety of kernels: quintic, Wendland, sinc etc.
    * [-] accurate moment-based density reconstruction.
+   * [*] adaptive smoothing length with correct tree support
 1. **Initial data generators**: Extremely important for a good particle simulation. In general, random
 particle sprinkling won't work!
    * [+] uniform perturbed face-centered lattice in arbitrary dimensions;
@@ -34,6 +35,7 @@ particle sprinkling won't work!
    * [*] Tillotson EoS;
    * [-] Mie-Grüneisen equation of state;
    * [-] EoSs from CompOSE library
+   * [-] more tabulated EoSs from [here](https://stellarcollapse.org/equationofstate)
 1. **Boundary conditions**: Several tests and interesting problems require various boundary conditions.
 It becomes more involved if combindations of these conditions are used in multiple dimensions, especially with parallelization. Finally, SPH has difficulties with non-flat boundary conditions or with corners
 which are not 90'.
