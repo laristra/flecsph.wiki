@@ -34,8 +34,8 @@ particle sprinkling won't work!
    * [*] cold neutron star EoS;
    * [*] Tillotson EoS;
    * [-] Mie-Grüneisen equation of state;
-   * [-] EoSs from CompOSE library
-   * [-] more tabulated EoSs from [here](https://stellarcollapse.org/equationofstate)
+   * [*] EoSs from CompOSE library
+   * [*] more tabulated EoSs from [here](https://stellarcollapse.org/equationofstate)
 1. **Boundary conditions**: Several tests and interesting problems require various boundary conditions.
 It becomes more involved if combindations of these conditions are used in multiple dimensions, especially with parallelization. Finally, SPH has difficulties with non-flat boundary conditions or with corners
 which are not 90'.
