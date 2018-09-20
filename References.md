@@ -1,0 +1,1 @@
+[Astrophysical Smoothed Particle Hydrodynamics](http://www.faculty.jacobs-university.de/srosswog/New_Astronomy_Rev.pdf) by Rosswog 2009
