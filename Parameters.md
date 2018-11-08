@@ -4,4 +4,4 @@
 
 Several I/O behaviors are possible with FleCSPH. 
 
-[Link to I/O parameters](I-O-parameters.md)
+[Link to I/O parameters](wiki/I-O-parameters.md)
