@@ -3,3 +3,5 @@
 ## I/O parameters 
 
 Several I/O behaviors are possible with FleCSPH. 
+
+[Link to I/O parameters](I-O-parameters.md)
