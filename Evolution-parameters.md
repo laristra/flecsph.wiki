@@ -9,5 +9,5 @@
 - **adaptive_timestep** (default no)
     * yes: The timestep will be recomputed at every iteration based on either: acceleration, viscosity and energy. 
     * no: Contant timestep.
-- **timestep_cfl_factor** (default 1)
-    * 0.25 ? 
+- **timestep_cfl_factor** (default 0.25)
+    * Courant-Friedrichs-Lewy factor (between the timestep and particle separation)
