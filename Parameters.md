@@ -2,12 +2,8 @@
 
 ## [Timestepping and iterations](timestepping-and-iterations)
 
-## Evolution parameters 
+## [Evolution parameters](evolution-parameters)
 
-[Link to evolution parameters](evolution-parameters)
+## [I/O parameters](I-O-parameters)
 
-## I/O parameters 
-
-Several I/O behaviors are possible with FleCSPH. 
-
-[Link to I/O parameters](I-O-parameters)
+TODO description of I/O
