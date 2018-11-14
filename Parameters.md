@@ -2,7 +2,7 @@
 
 ## Evolution parameters 
 
-[Link to evolution parameters](evoluation-parameters)
+[Link to evolution parameters](evolution-parameters)
 
 ## I/O parameters 
 
