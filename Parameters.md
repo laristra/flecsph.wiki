@@ -1,9 +1,9 @@
 # Description of the parameters 
 
+## [Semantics of HDF5 I/O parameters, multi-file output and restarts](Semantics-of-I-O-parameters)
+
 ## [Timestepping and iterations](timestepping-and-iterations)
 
 ## [Evolution parameters](evolution-parameters)
 
-## [I/O parameters](I-O-parameters)
-
-TODO description of I/O
+## [Setting up equilibrium particle configurations](Equilibrium-particle-configurations)
