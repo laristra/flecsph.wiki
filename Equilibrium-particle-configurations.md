@@ -18,14 +18,14 @@ Steps 1 and 3 are produced with initial data generators, Step 2 - with hydro dri
 ```
 This lattice does not conform to the target density profile. For example, it can be a uniform sphere of smaller radius but the same mass as a target profile, which is then relaxed in Step 2 to the target profile by applying external force.
 
-2. Relax particles by evolving hydrodynamics in a density-supporting external potential:
+2. Relax particles by evolving in a density-supporting external potential - file [relaxation.par](parfiles/relaxation.par):
 ```
   # starts from "mesa_initial.h5part" 
   # outputs "mesa_relaxation.h5part"
   ./hydro_3d relaxation.par 
 ```
 
-3. Modify quantities on the particles (right now only working in Sedov ID generator). Sedov generator can overwrite pressure, internal energy and blast energy for a given particles configuration:
+3. Modify quantities on the particles (right now only working in Sedov ID generator) - file [modify_particles.par](parfiles/modify_particles.par). Sedov generator can overwrite pressure, internal energy and blast energy for a given particles configuration:
 ``` 
   # reads the last step in "mesa_relaxation.h5part"
   # modifies it with new quantities
@@ -33,7 +33,7 @@ This lattice does not conform to the target density profile. For example, it can
 
 ```
 
-4. Evolution run:
+4. Evolution run - file [evolve.par](parfiles/evolve.par):
 ```
   # reads in "mesa_relaxation.h5part" 
   # outputs "mesa_evolution.h5part"
