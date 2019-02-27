@@ -5,12 +5,12 @@ Below is a list of current development sub-topics in FleCSPH. (+), (-) and (*) m
 1. **Shocktube tests**: This is a must in every hydro code. We should have this working and giving reasonable results with a good level of accuracy for even as low as 1000 particles.
    * [+] all five Sod tests, not just the 1st, because they test different aspects;
    * [-] choice of viscosity prescriptions;
-   * [*] shock tests in 2D and 3D.
+   * [+] shock tests in 2D and 3D.
 1. **Improved SPH**: simple and efficient improvements over standard SPH
    * [-] improved gradient estimators, e.g. linear-exact gradient;
    * [+] variety of kernels: quintic, Wendland, sinc etc.
    * [-] accurate moment-based density reconstruction.
-   * [*] adaptive smoothing length with correct tree support
+   * [+] adaptive smoothing length with correct tree support
 1. **Initial data generators**: Extremely important for a good particle simulation. In general, random
 particle sprinkling won't work!
    * [+] uniform perturbed face-centered lattice in arbitrary dimensions;
@@ -18,9 +18,9 @@ particle sprinkling won't work!
    * [*] binary white dwarf system;
    * [*] binary neutron star system.
 1. **Testing accuracy of hydrodynamics**: General fluid tests
-   * [+] Noh test  - Irina has coded this up;
-   * [-] Kelvin-Helmholtz instability, 2D and 3D;
-   * [-] Rayleigh-Taylor inst., 2D and 3D;
+   * [+] Noh test: 1D, 2D, 3D;
+   * [+] Kelvin-Helmholtz instability, 2D and 3D;
+   * [+] Rayleigh-Taylor inst., 2D and 3D;
    * [-] Gresho-Chen vortex.
 1. **Conservation laws**: Without gravity, these must be maintained at machine precision.
    * [+] conservation of momentum;
@@ -40,7 +40,7 @@ particle sprinkling won't work!
 It becomes more involved if combindations of these conditions are used in multiple dimensions, especially with parallelization. Finally, SPH has difficulties with non-flat boundary conditions or with corners
 which are not 90'.
    * [-] reflective;
-   * [-] periodic;
+   * [+] periodic;
    * [-] inflow;
    * [-] outflow;
    * [-] combinations;
@@ -49,10 +49,10 @@ which are not 90'.
    * [+] scalar output;
    * [*] 1D output: e.g., 1D cuts - SPH values along the x/y/z-axis;
    * [-] same for 2D;
-   * [*] 3D: H5part: full 3D output;
-   * [-] checkpointing.
+   * [+] 3D: H5part: full 3D output;
+   * [*] checkpointing.
 1. **Simulation input: parameter files**: My personal preference is to have a single parameter file which specifies all simulation parameters that do not require recompilation of the application. It allows to run tests efficiently and keep track of previous simulations.
-   * [-] discuss parameter input format for FleCSPH.
+   * [+] parameter input for FleCSPH.
 1. **Time integrators**
    * [+] Leap frog integrator;
    * [-] Runge-Kutta explicit methods - think about how to implement general RK in the high-level functional task-based framework; What would be the best framework to advect additional quantities with the fluid?
