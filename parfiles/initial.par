@@ -1,0 +1,35 @@
+#
+# Sperical particle distribution: initial data parameter file
+# Usage: ./sedov_3d_generator <this_file>.par to generate initial data
+#
+  initial_data_prefix = "mesa_initial"
+  
+  # geometry: spherical domain with radius R = 1
+  domain_type = 1   # 0:box, 1:sphere
+  sphere_radius = 1 # can be smaller (0.920393)
+
+  # icosahedra lattice with small perturbations
+  lattice_nx =  24  # particle lattice dimension
+  lattice_type = 3  # 0:rectangular, 1:hcp, 2:fcc, 3:icosahedral
+  lattice_perturbation_amplitude = 0.1 # in units of sm. length
+  
+  # equation of state type and parameters
+  eos_type = "polytropic"
+  poly_gamma = 1.4         # polytropic index
+  
+  # density and pressure for relaxation stage
+  rho_initial = 1.0
+  pressure_initial = 0.001
+
+  # since we only need spherical distribution of particles,
+  # set Sedov energy to zero
+  sedov_blast_energy = 0.0 
+  
+  # use a good kernel
+  sph_kernel = "Wendland C6"
+  sph_eta = 1.6
+  
+  # the "mesa" density profile is flat with a smooth rim
+  density_profile = "mesa"
+  external_force_type = "spherical density support"
+

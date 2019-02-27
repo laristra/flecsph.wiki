@@ -1,0 +1,30 @@
+#
+# Write Sedov initial data on existing spherical particle distribution
+# Usage: ./sedov_3d_generator <this_file>.par
+# WARNING: overwrites initial_data_prefix
+#
+  modify_initial_data = yes
+
+  # read from the previously generated file
+  initial_data_prefix = "mesa_relaxation"
+  initial_iteration = 2000
+
+  # geometry: spherical domain with radius R = 1
+  domain_type = 1   # 0:box, 1:sphere
+  sphere_radius = 1.0
+
+  # equation of state type and parameters
+  eos_type = "polytropic"
+  poly_gamma = 1.4         # polytropic index
+  
+  # reset thermodynamical quantities
+  density_profile = "mesa"
+  rho_initial = 1.0        # !! must be the same as in relaxation.par
+  pressure_initial = 1e-7  # resets pressure to a new value
+  sedov_blast_energy = 0.1
+  sedov_blast_radius = 6.0 # in units of particle separation
+
+  # good kernel
+  sph_kernel = "Wendland C6"
+  sph_eta = 1.6
+

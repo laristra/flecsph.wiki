@@ -1,0 +1,43 @@
+#
+# Sperical particle distribution: relaxation phase
+# Use ./hydro_3d <this_file>.par to evolve into relaxed state
+#
+
+# initial data 
+  initial_data_prefix = "mesa_initial"
+  
+  # geometry
+  domain_type = 1   # 0:box, 1:sphere
+  sphere_radius = 1.0
+
+  # the "mesa" density profile is flat with a smooth density die-out
+  density_profile = "mesa"
+  external_force_type = "spherical density support"
+  rho_initial = 1.0
+  pressure_initial = 0.001
+
+# evolution
+  final_iteration = 2000
+  relaxation_steps = 2000
+  relaxation_beta  = 1.0 
+  relaxation_gamma = 1e-5
+  
+  initial_dt = 1.e-6
+  timestep_cfl_factor = 0.1
+  
+  out_screen_every = 1
+  out_scalar_every = 1
+  out_h5data_every = 10
+  output_h5data_prefix = "mesa_relaxation"
+  
+  thermokinetic_formulation = yes
+  adaptive_timestep = yes
+  sph_variable_h = yes
+
+  # use "ideal fluid" equation of state -- to avoid negative int. energy
+  eos_type = "polytropic"
+  poly_gamma = 1.4 # polytropic index
+  
+  sph_kernel = "Wendland C6"
+  sph_eta = 1.6
+  
