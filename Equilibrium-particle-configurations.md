@@ -11,7 +11,7 @@ There are four steps:
 
 Steps 1 and 3 are produced with initial data generators, Step 2 - with hydro driver, Step 4 can be either hydro or newtonian. The following example demonstrates how to generate a spherical distribution of particles, relax it to quasi-equilibrium state, add blast energy at the origin and evolve (producing Sedov blast wave in a given density profile): 
 
-1. Produce close-packed lattice with a target mass:
+1. Produce close-packed lattice with a target mass - file [[/parfiles/initial.par|initial.par]]:
 ```
   # produces "mesa_initial.h5part":
   ./sedov_3d_generator initial.par  
