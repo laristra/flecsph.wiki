@@ -1,22 +1,21 @@
 # Setting up equilibrium particle configurations
 
 This page describes generic setup for preparing close-to-equilibrium particle configurations.
-**WARNING:** at the moment, only works with Sedov test in 3D.
 
 There are four steps:
-1. generate initial data lattice - usually tightly packed HCP, FCC or icosahedral shells;
+1. generate initial data lattice - tightly packed HCP, FCC or icosahedral shells in 3D, or hexagonal lattice in 2D;
 2. particle relaxation run;
 3. [optional] modify quantities on the particles -- assign new ones (for example, assign velocity field, reduce pressure, add blast energy etc.);
 4. evolution run.
 
-Steps 1 and 3 are produced with initial data generators, Step 2 - with hydro driver, Step 4 can be either hydro or newtonian. The following example demonstrates how to generate a spherical distribution of particles, relax it to quasi-equilibrium state, add blast energy at the origin and evolve (producing Sedov blast wave in a given density profile): 
+Steps 1 and 3 are produced with initial data generators, Step 2 - with hydro driver, Step 4 can be either hydro or newtonian. The following example demonstrates how to generate a spherical distribution of particles in 2D or 3D, relax it to quasi-equilibrium state, add blast energy at the origin and evolve (producing Sedov blast wave in a given density profile): 
 
-1. Produce close-packed lattice with a target mass - file [initial.par](parfiles/initial.par):
+1. Produce close-packed lattice with a target mass - using [initial.par](parfiles/initial.par):
 ```
   # produces "mesa_initial.h5part":
-  ./sedov_3d_generator initial.par  
+  ./sedov_3d_generator initial.par
 ```
-This lattice does not conform to the target density profile. For example, it can be a uniform sphere of smaller radius but the same mass as a target profile, which is then relaxed in Step 2 to the target profile by applying external force.
+This lattice does not yet conform to the target density profile. In this example, it is a uniform sphere of smaller radius but the same mass as a target profile, which is then relaxed in Step 2 to the target profile by applying external force and the drag.
 
 2. Relax particles by evolving in a density-supporting external potential - file [relaxation.par](parfiles/relaxation.par):
 ```
@@ -25,7 +24,7 @@ This lattice does not conform to the target density profile. For example, it can
   ./hydro_3d relaxation.par 
 ```
 
-3. Modify quantities on the particles (right now only working in Sedov ID generator) - file [modify_particles.par](parfiles/modify_particles.par). Sedov generator can overwrite pressure, internal energy and blast energy for a given particles configuration:
+3. Modify quantities on the particles - file [modify_particles.par](parfiles/modify_particles.par). This example is for Sedov ID generator, which overwrites pressure, internal energy and blast energy for a given particles configuration:
 ``` 
   # reads the last step in "mesa_relaxation.h5part"
   # modifies it with new quantities
