@@ -3,7 +3,8 @@
 This page describes generic setup for preparing close-to-equilibrium particle configurations. The example is written for Sedov test 3D, but it should work just as well in 2D or 1D with small modifications (see below).
 
 There are four steps:
-1. generate initial data lattice - tightly packed HCP, FCC or icosahedral shells in 3D, or hexagonal lattice in 2D;
+1. generate initial data lattice - tightly packed HCP, FCC or icosahedral shells in 3D, 
+hexagonal lattice in 2D, or a simple uniformly spaced lattice in 1D;
 2. particle relaxation run;
 3. [optional] modify quantities on the particles -- assign new ones (for example, assign velocity field, reduce pressure, add blast energy etc.);
 4. evolution run.
