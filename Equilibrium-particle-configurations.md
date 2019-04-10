@@ -1,6 +1,6 @@
 # Setting up equilibrium particle configurations
 
-This page describes generic setup for preparing close-to-equilibrium particle configurations.
+This page describes generic setup for preparing close-to-equilibrium particle configurations. The example is written for 3D, but it should work just as well in 2D or 1D with small modifications (see below). 
 
 There are four steps:
 1. generate initial data lattice - tightly packed HCP, FCC or icosahedral shells in 3D, or hexagonal lattice in 2D;
@@ -10,10 +10,10 @@ There are four steps:
 
 Steps 1 and 3 are produced with initial data generators, Step 2 - with hydro driver, Step 4 can be either hydro or newtonian. The following example demonstrates how to generate a spherical distribution of particles in 2D or 3D, relax it to quasi-equilibrium state, add blast energy at the origin and evolve (producing Sedov blast wave in a given density profile): 
 
-1. Produce close-packed lattice with a target mass - using [initial.par](parfiles/initial.par):
+1. Produce close-packed lattice with a target mass - using [initial.par](parfiles/initial.par)  (Note: edit the radius in initial.par for 1D or 2D setups):
 ```
   # produces "mesa_initial.h5part":
-  ./sedov_3d_generator initial.par
+  ./sedov_3d_generator initial.par # (or use sedov_1d/2d for 1D or 2D resp.)
 ```
 This lattice does not yet conform to the target density profile. In this example, it is a uniform sphere of smaller radius but the same mass as a target profile, which is then relaxed in Step 2 to the target profile by applying external force and the drag.
 
