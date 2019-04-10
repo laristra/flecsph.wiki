@@ -1,6 +1,6 @@
 # Setting up equilibrium particle configurations
 
-This page describes generic setup for preparing close-to-equilibrium particle configurations. The example is written for 3D, but it should work just as well in 2D or 1D with small modifications (see below). 
+This page describes generic setup for preparing close-to-equilibrium particle configurations. The example is written for Sedov test 3D, but it should work just as well in 2D or 1D with small modifications (see below).
 
 There are four steps:
 1. generate initial data lattice - tightly packed HCP, FCC or icosahedral shells in 3D, or hexagonal lattice in 2D;
