@@ -1,6 +1,6 @@
 #
 # Sedov blast wave: evolution
-# Usage: ./hydro_3d <this_file>.par
+# Usage: ./hydro_[123]d <this_file>.par
 #
 
 # initial data
@@ -20,10 +20,9 @@
   final_iteration = 800
   out_screen_every = 1
   out_scalar_every = 1
-  out_h5data_every = 1
+  out_h5data_every = 10
   output_h5data_prefix = "mesa_evolution"
   thermokinetic_formulation = yes
   adaptive_timestep = yes
   sph_variable_h = yes
-
 

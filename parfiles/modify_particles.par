@@ -1,6 +1,6 @@
 #
 # Write Sedov initial data on existing spherical particle distribution
-# Usage: ./sedov_3d_generator <this_file>.par
+# Usage: ./sedov_[123]d_generator <this_file>.par
 # WARNING: overwrites initial_data_prefix
 #
   modify_initial_data = yes
@@ -20,9 +20,9 @@
   # reset thermodynamical quantities
   density_profile = "mesa"
   rho_initial = 1.0        # !! must be the same as in relaxation.par
-  pressure_initial = 1e-7  # resets pressure to a new value
-  sedov_blast_energy = 0.1
-  sedov_blast_radius = 6.0 # in units of particle separation
+  pressure_initial = 1e-7  # resets pressure
+  sedov_blast_energy = 1.e-6
+  sedov_blast_radius = 2.0 # in units of particle separation
 
   # good kernel
   sph_kernel = "Wendland C6"
