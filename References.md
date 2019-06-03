@@ -11,6 +11,10 @@ Good review paper by Rosswog to derive SPH equations.
 
 [Astrophysical Smoothed Particle Hydrodynamics](http://www.faculty.jacobs-university.de/srosswog/New_Astronomy_Rev.pdf) by Rosswog 2009
 
+Another review paper by Price
+
+[Smoothed Particle Hydrodynamics and Magnetohydrodynamics](https://arxiv.org/pdf/1012.1885.pdf) by Price 2010
+
 Review of SPH by Monaghan who is founder of SPH
 
 [Smoothed Particle Hydrodynamics](http://articles.adsabs.harvard.edu/cgi-bin/nph-iarticle_query?1992ARA%26A..30..543M&amp;data_type=PDF_HIGH&amp;whole_paper=YES&amp;type=PRINTER&amp;filetype=.pdf) by Monaghan 1992
