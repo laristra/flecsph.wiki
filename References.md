@@ -1,7 +1,7 @@
 ## References
 updated Jun.3.2019
 
-These are several references if you are interested to learn possible theories/methodologies in our code.
+These are several references if you are interested to learn details in our code.
 Obviously, these are not all references you can find. Please feel free to add more references if you
 have more.
 
