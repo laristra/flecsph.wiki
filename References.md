@@ -32,10 +32,9 @@ LANL's old SNSPH code methodology paper
 
 ### Fast Multipole Method
 
-[A Fast Algorithm for Particle Simulations] (https://www.stat.uchicago.edu/~lekheng/courses/302/classics/greengard-rokhlin.pdf) by Greengard et al. 1987
+[A Fast Algorithm for Particle Simulations](https://www.stat.uchicago.edu/~lekheng/courses/302/classics/greengard-rokhlin.pdf) by Greengard et al. 1987
 
-[A Fast Adaptive Multipole Algorithm
-in Three Dimensions](https://pdfs.semanticscholar.org/34d5/1f1fc1be7c57739dfb699150a7015af352e8.pdf) by Cheng et al. 1999
+[A Fast Adaptive Multipole Algorithm in Three Dimensions](https://pdfs.semanticscholar.org/34d5/1f1fc1be7c57739dfb699150a7015af352e8.pdf) by Cheng et al. 1999
 
 [A Fast Multipole Method for Stellar Dynamics](https://comp-astrophys-cosmol.springeropen.com/track/pdf/10.1186/s40668-014-0001-7) by Dehnen 2014
 
