@@ -15,7 +15,7 @@ Review of SPH by Monaghan who is founder of SPH
 
 [Smoothed Particle Hydrodynamics](http://articles.adsabs.harvard.edu/cgi-bin/nph-iarticle_query?1992ARA%26A..30..543M&amp;data_type=PDF_HIGH&amp;whole_paper=YES&amp;type=PRINTER&amp;filetype=.pdf) by Monaghan 1992
 
-Contains discussions on different kernels that we currently use
+Discussion on different kernels that we currently use
 
 [Smoothed Particle Hydrodynamics (SPH): an Overview
 and Recent Developments](https://pdfs.semanticscholar.org/6ae2/960b7cbeab3e1969033b343dbe3594c99cb3.pdf) by Liu 2010
