@@ -24,7 +24,7 @@ Discussion on different kernels that we currently use
 [Smoothed Particle Hydrodynamics (SPH): an Overview
 and Recent Developments](https://pdfs.semanticscholar.org/6ae2/960b7cbeab3e1969033b343dbe3594c99cb3.pdf) by Liu 2010
 
-### Introduction for hashed octree
+### Introduction to hashed octree
 
 LANL's old SNSPH code methodology paper
 
