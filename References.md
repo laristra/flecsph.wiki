@@ -5,7 +5,7 @@ These are several references if you are interested to learn details in our code.
 Obviously, these are not all references you can find. Please feel free to add more references if you
 have more.
 
-### Introduction to SPH formalism
+### SPH formalism
 
 Good review paper by Rosswog to derive SPH equations.
 
@@ -24,11 +24,20 @@ Discussion on different kernels that we currently use
 [Smoothed Particle Hydrodynamics (SPH): an Overview
 and Recent Developments](https://pdfs.semanticscholar.org/6ae2/960b7cbeab3e1969033b343dbe3594c99cb3.pdf) by Liu 2010
 
-### Introduction to hashed octree
+### Hashed octree
 
 LANL's old SNSPH code methodology paper
 
 [A Parallel Hashed Oct-Tree N-Body Algorithm](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.92.7215&rep=rep1&type=pdf) by Warren 1993
+
+### Fast Multipole Method
+
+[A Fast Algorithm for Particle Simulations] (https://www.stat.uchicago.edu/~lekheng/courses/302/classics/greengard-rokhlin.pdf) by Greengard et al. 1987
+
+[A Fast Adaptive Multipole Algorithm
+in Three Dimensions](https://pdfs.semanticscholar.org/34d5/1f1fc1be7c57739dfb699150a7015af352e8.pdf) by Cheng et al. 1999
+
+[A Fast Multipole Method for Stellar Dynamics](https://comp-astrophys-cosmol.springeropen.com/track/pdf/10.1186/s40668-014-0001-7) by Dehnen 2014
 
 ### Some applications 
 
