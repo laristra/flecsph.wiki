@@ -24,6 +24,10 @@ Discussion on different kernels that we currently use
 [Smoothed Particle Hydrodynamics (SPH): an Overview
 and Recent Developments](https://pdfs.semanticscholar.org/6ae2/960b7cbeab3e1969033b343dbe3594c99cb3.pdf) by Liu 2010
 
+Another interesting paper
+
+[Boosting the accuracy of SPH techniques: Newtonian and special-relativistic tests](https://arxiv.org/pdf/1405.6034.pdf) by Rosswog 2014
+
 ### Hashed octree
 
 LANL's old SNSPH code methodology paper
