@@ -1,13 +1,23 @@
 # Welcome to FleCSPH wiki page
 
-TODO : Finish this out
+![](https://github.com/laristra/flecsph/blob/master/doc/flecsph_logo_bg.png)
 
-Basic information such as building FleCSPH is described in [README](https://github.com/laristra/flecsph/blob/master/README.md).
+FleCSPH is a multi-physics compact application that implements a smoothed-particle hydrodynamics solver for the solution of Lagrangian problems in various multiphysics problem including hydrodynamics and astrophysics. This wiki page provides detailed description of the project.
 
-Detailed information about our implementation is in our [note](https://github.com/laristra/flecsph/blob/master/doc/notes.pdf).
+## Where you should go to find relevant pieces of information?
 
-Other useful tools such as analysis and visualization can be found in [tools](https://github.com/laristra/flecsph/tree/master/tools) directory
+- Basic information such as building FleCSPH is described in [README](https://github.com/laristra/flecsph/blob/master/README.md).
 
-Information for list of parameters can be found in [parameters](https://github.com/laristra/flecsph/wiki/Parameters) page. Example parameters for testing can be found in [data](https://github.com/laristra/flecsph/tree/master/data) directory
+- Detailed information about our implementations and functionalities of FleCSPH is in our [note](https://github.com/laristra/flecsph/blob/master/doc/notes.pdf).
 
-For developers who are interested to contribute, please see list of project in [Project Outline](https://github.com/laristra/flecsph/wiki/Project-Outline-for-developer) page
+- Other useful tools such as analysis and visualization can be found in [tools](https://github.com/laristra/flecsph/tree/master/tools) directory. All of scripts and codes are mostly self-documented.
+
+- Information for list of parameters can be found in [parameters](https://github.com/laristra/flecsph/wiki/Parameters) page. Example parameters for testing can be found in [data](https://github.com/laristra/flecsph/tree/master/data) directory
+
+- For developers who are interested to contribute, please see list of project in [Project Outline](https://github.com/laristra/flecsph/wiki/Project-Outline-for-developer) page
+
+## Contacts
+If you have any more questions or concerns regarding FleCSPH, please contact our support email via flecsph-support@lanl.gov. 
+
+
+- Some references that might be useful for users are listed in [References](https://github.com/laristra/flecsph/wiki/References)
