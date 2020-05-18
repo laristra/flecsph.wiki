@@ -16,8 +16,7 @@ FleCSPH is a multi-physics compact application that implements a smoothed-partic
 
 - For developers who are interested to contribute, please see list of project in [Project Outline](https://github.com/laristra/flecsph/wiki/Project-Outline-for-developer) page
 
+- Some references that might be useful for users are listed in [References](https://github.com/laristra/flecsph/wiki/References)
+
 ## Contacts
 If you have any more questions or concerns regarding FleCSPH, please contact our support email via flecsph-support@lanl.gov. 
-
-
-- Some references that might be useful for users are listed in [References](https://github.com/laristra/flecsph/wiki/References)
