@@ -8,7 +8,7 @@ FleCSPH is a multi-physics compact application that implements a smoothed-partic
 
 - Basic information such as building FleCSPH is described in [README](https://github.com/laristra/flecsph/blob/master/README.md).
 
-- Detailed information about our implementations and functionalities of FleCSPH is in our [note](https://github.com/laristra/flecsph/blob/master/doc/notes.pdf).
+- Detailed information about our implementations and functionalities of FleCSPH is in our [note](/Users/hyunlim/Desktop/project/gitlab/flecsph-gitlab/flecsph/doc/notes/notes.pdf "note pdf").
 
 - Other useful tools such as analysis and visualization can be found in [tools](https://github.com/laristra/flecsph/tree/master/tools) directory. All of scripts and codes are mostly self-documented.
 
