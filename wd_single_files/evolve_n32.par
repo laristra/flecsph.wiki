@@ -3,7 +3,7 @@
 #
 # initial data
   initial_data_prefix = "wd_modified_n32"
-  eos_type = "ideal fluid"
+  eos_type = "polytropic"
   poly_gamma = 1.66667   # polytropic index
   rho_initial = 5.2e+6
   pressure_initial = 1.56085e+23
@@ -12,7 +12,7 @@
 
 # gravity related parameters:
   enable_fmm = yes
-  fmm_macangle = 0.0
+  fmm_macangle = 0.3
   #fmm_max_cell_mass = 0.1
 
 # evolution parameters:
@@ -29,7 +29,7 @@
   out_diagnostic_every = 10
   output_h5data_prefix = "wd_evolution_n32"
 
-  thermokinetic_formulation = no
+  thermokinetic_formulation = yes
   adaptive_timestep = yes
   sph_variable_h = yes
   evolve_internal_energy = yes
