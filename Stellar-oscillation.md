@@ -189,7 +189,7 @@ Finally, we evolve white dwarf data from previous steps with self-gravity. To do
   out_diagnostic_every = 10
   output_h5data_prefix = "wd_evolution_n32"
 
-  thermokinetic_formulation = no
+  thermokinetic_formulation = yes
   adaptive_timestep = yes
   sph_variable_h = yes
   evolve_internal_energy = yes
@@ -204,5 +204,17 @@ Note that you can find `newtonian_3d` in your `${PATH_TO_FLECSPH}/flecsph/build/
 
 ## Analyze the result
 
+The purpose of this test is checking conservation property for coupled system of hydrodynamics and gravity.
+For gravity computation, we use fast multipole method (FMM). We compare conservation of
+energy, linear momentum, and angular momentum, computed using the FMM approximation, and using exact N-body
+computation. 
 
+You can obtain both FMM and exact N-body results by changing `fmm_macangle` parameter in `evolve_n32.par`.
+If you set `fmm_macangle=0.0` this will provide exact N-body result. If you set `fmm_macangle > 0.0`, you will
+use FMM approximation to compute gravitational force. 
+
+After successful evolution simulation, you will get `scalar_reductions.dat` file that contains information of
+energy, linear and angular momentum during iterations. You can compare FMM results with exact N-body results by varying `fmm_macangle`. 
+
+There are several different ways to plot the results. We encourage user to use whatever user's convenient way but please contact flecsph-support@lanl.gov if you would like to get plotting script and example result data from us.
 
