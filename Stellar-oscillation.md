@@ -7,7 +7,7 @@ As a standard test of the numerical method for simulating self-gravitating fluid
 
 For initial data, we first solve the Lane-Emden equation. This results
 in a white dwarf with mass 0.2 solar mass and radius 4790 km. We provide 
-radial density profile [here](files/density_profile_nr8000.dat "Density profile data"). 
+radial density profile [here](wd_single_files/density_profile_nr8000.dat "Density profile data"). 
 If you are interested in solving your self, please
 check `wdID` directoy in `tools/starID_tools` directory.
 
@@ -49,7 +49,8 @@ To do that, create `initial_n32.par` using below parameters
   sph_eta = 1.5
 ```
 
-You can also directly download this parameter from Using this, we can generate initial data via below command
+You can also directly download this parameter file [here](wd_single_files/initial_n32.par).
+Using this, we can generate initial data via below command
 ```
 mpirun -np 1 ./sedov_3d_generator wd_initial_n32.par
 ```

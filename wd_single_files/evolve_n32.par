@@ -1,0 +1,37 @@
+#
+# Test of Gravity
+#
+# initial data
+  initial_data_prefix = "wd_modified_n32"
+  eos_type = "ideal fluid"
+  poly_gamma = 1.66667   # polytropic index
+  rho_initial = 5.2e+6
+  pressure_initial = 1.56085e+23
+  sphere_radius = 4.79283e+08
+  domain_type = 1          # 0:box, 1:sphere
+
+# gravity related parameters:
+  enable_fmm = yes
+  fmm_macangle = 0.0
+  #fmm_max_cell_mass = 0.1
+
+# evolution parameters:
+  sph_kernel = "Wendland C6"
+  sph_eta = 1.6
+
+  initial_dt = 1.e-12
+  timestep_cfl_factor = 0.5
+  
+  final_iteration = 10000
+  out_screen_every = 1
+  out_scalar_every = 1
+  out_h5data_every = 100
+  out_diagnostic_every = 10
+  output_h5data_prefix = "wd_evolution_n32"
+
+  thermokinetic_formulation = no
+  adaptive_timestep = yes
+  sph_variable_h = yes
+  evolve_internal_energy = yes
+  relaxation_repulsion_gamma = 0.0
+  gravitational_constant = 6.67383e-8
