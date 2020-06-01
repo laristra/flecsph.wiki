@@ -39,7 +39,7 @@ Using this, we can generate initial data via below command
 ```
 mpirun -np 1 ./sodtube_1d_generator sod_test1_n10000.par
 ```
-Note that you can find `sodtube_1d_generator` in your `${PATH_TO_FLECSPH}/flecph/build/app/id_generators` or `${CMAKE_PRE_PATH}/bin` based on your compilation procedure. After successful generation, you will have `sod_test1_n10000.h5part` file.
+Note that you can find `sodtube_1d_generator` in your `${PATH_TO_FLECSPH}/flecsph/build/app/id_generators` or `${CMAKE_PRE_PATH}/bin` based on your compilation procedure. After successful generation, you will have `sod_test1_n10000.h5part` file.
 
 ## Run test
 After generating initial data, you can run the test with same parameter file using below command
@@ -47,7 +47,7 @@ Using this, we can generate initial data via below command
 ```
 mpirun -np 1 ./hydro_1d sod_test1_n10000.par
 ```
-Note that you can find `hydro_1d` in your `${PATH_TO_FLECSPH}/flecph/build/app/drivers` or `${CMAKE_PRE_PATH}/bin` based on your compilation procedure. After successful evolution, you will have `ev_sod_test1_n10000.h5part` file.
+Note that you can find `hydro_1d` in your `${PATH_TO_FLECSPH}/flecsph/build/app/drivers` or `${CMAKE_PRE_PATH}/bin` based on your compilation procedure. After successful evolution, you will have `ev_sod_test1_n10000.h5part` file.
 
 ### Making plot
 
