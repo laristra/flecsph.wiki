@@ -18,5 +18,15 @@ FleCSPH is a multi-physics compact application that implements a smoothed-partic
 
 - Some references that might be useful for users are listed in [References](https://github.com/laristra/flecsph/wiki/References)
 
+## Several examples you may want to try
+
+We provide several example tests to understand code structure, how you can run some problems. These examples will demonstrate our functionalities for hydrodynamics and gravity computation. To perform these examples, you must successfully build FleCSPH first. Please follow [README](https://github.com/laristra/flecsph/blob/master/README.md) for building procedure
+
+- [1D Sod shock tube test](https://github.com/laristra/flecsph/wiki/1D-Sod-shock-tube-test)
+
+- [Stellar oscillation](https://github.com/laristra/flecsph/wiki/Stellar-oscillation)
+
+- [Binary white dwarfs merger](https://github.com/laristra/flecsph/wiki/Binary-white-dwarfs-merger)
+
 ## Contacts
 If you have any more questions or concerns regarding FleCSPH, please contact our support email via flecsph-support@lanl.gov. 
