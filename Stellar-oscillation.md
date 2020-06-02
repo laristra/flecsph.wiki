@@ -7,7 +7,7 @@ As a standard test of the numerical method for simulating self-gravitating fluid
 For initial data, we first solve the Lane-Emden equation. This results
 in a white dwarf with mass 0.2 solar mass and radius 4790 km. We provide 
 radial density profile [here](wd_single_files/density_profile_nr8000.dat "Density profile data"). 
-If you are interested in solving your self, please
+If you are interested in solving yourself, please
 check `wdID` directoy in `tools/starID_tools` directory.
 
 Using this profile, we set up particle configuration on a perturbed icosahedral lattice.
