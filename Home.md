@@ -26,7 +26,7 @@ We provide several example tests to understand code structure, how you can run s
 
 - [Stellar oscillation](https://github.com/laristra/flecsph/wiki/Stellar-oscillation)
 
-- [Binary white dwarfs merger](https://github.com/laristra/flecsph/wiki/Binary-White-Dwarf-Merger)
+- [Binary white dwarf merger](https://github.com/laristra/flecsph/wiki/Binary-White-Dwarf-Merger)
 
 ## Contacts
 If you have any more questions or concerns regarding FleCSPH, please contact our support email via flecsph-support@lanl.gov. 
