@@ -184,3 +184,5 @@ Run the following python script to place these stars into a binary. Requirements
 ```
 python make_binary_system.py -f <star1.h5part> <star1.h5part> -a <orbital separation in cm>
 ```
+`make_binary_system.py` can be found in `tools` directory. After successful generation, you will have
+`binary.h5aprt`
