@@ -22,7 +22,7 @@ FleCSPH is a multi-physics compact application that implements a smoothed-partic
 
 We provide several example tests to understand code structure, how you can run some problems. These examples will demonstrate our functionalities for hydrodynamics and gravity computation. Below link will show detailed descriptions on each example problems. To perform these examples, you must successfully build FleCSPH first. Please follow [README](https://github.com/laristra/flecsph/blob/master/README.md) for building procedure.
 
-- [1D Sod shock tube test](https://github.com/laristra/flecsph/wiki/1D-Sod-shock-tube-test)
+- [1D Sod shock tube test](https://github.com/laristra/flecsph/wiki/1D-Sod-shock-tubes)
 
 - [Stellar oscillation](https://github.com/laristra/flecsph/wiki/Stellar-oscillation)
 
