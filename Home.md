@@ -32,7 +32,7 @@ We provide several example tests to understand code structure, how you can run s
 
 Julien Loiseau, Applied Computer Science Group (CCS-7), Los Alamos National Laboratory\
 Hyun Lim, The Computational Physics and Method Group (CCS-2), Los Alamos National Laboratory\
-Mark Alexander Randolph Kaltenborn, Department of Physics, The George Washington University and CCS-2, Los Alamos National Laboratory\ 
+Mark Alexander Randolph Kaltenborn, Department of Physics, The George Washington University and CCS-2, Los Alamos National Laboratory\
 Oleg Korobkin, CCS-7, Los Alamos National Laboratory\
 Christopher M. Mauney, HPC Environments Group, Los Alamos National Laboratory\
 Irina Sagert, CCS-2, Los Alamos National Laboratory\
