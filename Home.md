@@ -37,7 +37,7 @@ Oleg Korobkin, CCS-7, Los Alamos National Laboratory\
 Christopher M. Mauney, HPC Environments Group, Los Alamos National Laboratory\
 Irina Sagert, CCS-2, Los Alamos National Laboratory\
 Wesley P. Even, CCS-2, Los Alamos National Laboratory\
-Benjamin K. Bergen, CCS-7, Los Alamos National Laboratory\
+Benjamin K. Bergen, CCS-7, Los Alamos National Laboratory
 
 ## Contacts
 If you have any more questions or concerns regarding FleCSPH, please contact our support email via flecsph-support@lanl.gov. 
