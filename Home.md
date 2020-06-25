@@ -28,5 +28,23 @@ We provide several example tests to understand code structure, how you can run s
 
 - [Binary white dwarf merger](https://github.com/laristra/flecsph/wiki/Binary-White-Dwarf-Merger)
 
+## Current Active Contributors
+
+Julien Loiseau, Applied Computer Science Group (CCS-7), Los Alamos National Laboratory
+
+Hyun Lim, The Computational Physics and Method Group (CCS-2), Los Alamos National Laboratory
+
+Mark Alexander Randolph Kaltenborn, Department of Physics, The George Washington University and CCS-2, Los Alamos National Laboratory 
+
+Oleg Korobking, CCS-7, Los Alamos National Laboratory
+
+Christopher M. Mauney, HPC Environments Group, Los Alamos National Laboratory
+
+Irina Sagert, CCS-2, Los Alamos National Laboratory
+
+Wesley P. Even, CCS-2, Los Alamos National Laboratory
+
+Benjamin K. Bergen, CCS-7, Los Alamos National Laboratory
+
 ## Contacts
 If you have any more questions or concerns regarding FleCSPH, please contact our support email via flecsph-support@lanl.gov. 
