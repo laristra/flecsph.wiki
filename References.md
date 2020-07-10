@@ -45,7 +45,7 @@ LANL's old SNSPH code methodology paper
 ### Some applications 
 
 [Tidal Disruptions by Rotating Black Holes: Relativistic Hydrodynamics
-with Newtonian Codes](https://arxiv.org/pdf/1701.00303.pdf) by Tajeda et al. 2017
+with Newtonian Codes](https://arxiv.org/pdf/1701.00303.pdf) by Tejeda et al. 2017
 
 [Hydrodynamical Evolution of Coalescing Binary Neutron Star](http://articles.adsabs.harvard.edu/cgi-bin/nph-iarticle_query?1992ApJ...401..226R&amp;data_type=PDF_HIGH&amp;whole_paper=YES&amp;type=PRINTER&amp;filetype=.pdf)
 by Rasio et al. 1992
