@@ -6,7 +6,7 @@ FleCSPH is a multi-physics compact application that implements a smoothed-partic
 
 FleCSPH is actively developing to enhance capabilities so some of descriptions in here
 also may be changing in time. We provide a static version of instruction for building FleCSPH
-and description of example tests in [here](files/wiki-document.pdf "wiki-document pdf"). 
+and description of example tests in [here](files/wiki_document.pdf "wiki_document pdf"). 
 However, we recommend to refer descriptions in this wiki page to catch latest information.
 
 ## Where you should go to find relevant pieces of information?
