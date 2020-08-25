@@ -12,16 +12,16 @@ FleCSPH can now be installed as a Spack package:
 - Download spack at: github.com/spack/spack 
 - Follow installation instructions 
 - Use the following command to install core spack utilities:
-```{engine=sh}
+```{.bash}
 spack bootstrap
 ```
 - Run:
-```{engine=sh}
+```{.bash}
 spack install flecsph 
 ```
 This will build all the dependencies, compile and install FleCSPH. 
 In order to use FleCSPH executables simply run: 
-```{engine=sh}
+```{.bash}
 spack load flecsph 
 ```
 
@@ -41,28 +41,28 @@ convenient to use spack to automatically handle the dependencies:
 This will ensure that all the dependencies are satisfied.
 
 2. To inspect the dependencies:
-```{engine=sh}
+```{.bash}
 spack module tcl loads --dependencies flecsph@refactor
 ```
 If this command returns empty, use `spack bootstrap` for tcl.
 
 3. Load the FleCSPH dependencies installed by spack into the ``bash`` environment:
-```{engine=sh}
+```{.bash}
 source <(spack module tcl loads --dependencies flecsph)
 ```
 Unload FleCSPH itself as you will be using your own custom built version:
-```{engine=sh}
+```{.bash}
 module unload $(spack module tcl find flecsph)
 ```
 Inspect your module environment to make sure dependencies have been loaded:
-```{engine=sh}
+```{.bash}
 module list
 ```
 
 4. You can now build your development version with cmake as described below, 
 skipping all the dependencies.
 cmake should find all the dependencies from what you loaded with spack:
-```{engine=sh}
+```{.bash}
 mkdir build; cd build
 cmake .. \
     -DCMAKE_BUILD_TYPE=debug \
