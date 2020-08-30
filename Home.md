@@ -9,15 +9,15 @@ However, the static version may not be up-to-date with the wiki, so we recommend
 
 ## Where you should go to find relevant pieces of information?
 
-- Basic information, such as building and testing FleCSPH is described in [README](https://github.com/laristra/flecsph/blob/master/README.md).
+- Basic description, installation instructions and tests are given in [README](https://github.com/laristra/flecsph/blob/master/README.md).
 
-- Detailed information about our implementations and functionalities of FleCSPH is in our [note](files/notes.pdf "note pdf").
+- Detailed information about code algorithms and implemented functionalities is given in the LaTeX documentation in the [docs](https://github.com/laristra/flecsph/blob/master/doc/notes/notes.tex) subdirectory. Static PDF (may not be up-to-date): [notes.pdf](files/notes.pdf "note pdf").
 
-- Other useful tools such as analysis and visualization can be found in [tools](https://github.com/laristra/flecsph/tree/master/tools) directory. All of scripts and codes are mostly self-documented.
+- Setup scripts and handy tools for data analysis and visualization can be found in [tools](https://github.com/laristra/flecsph/tree/master/tools) directory. These scripts are mostly self-documented.
 
-- Information for list of parameters can be found in [parameters](https://github.com/laristra/flecsph/wiki/Parameters) page. Example parameters for testing can be found in [data](https://github.com/laristra/flecsph/tree/master/data) directory
+- Runtime parameters of FleCSPH are given in [parameters](https://github.com/laristra/flecsph/wiki/Parameters) page. Example input parameter files can be found in [data](https://github.com/laristra/flecsph/tree/master/data) directory.
 
-- For developers who are interested to contribute, please see list of project in [Project Outline](https://github.com/laristra/flecsph/wiki/Project-Outline-for-developer) page and [Development Guidelines](https://github.com/laristra/flecsph/blob/master/doc/development.md).
+- If you would like to contribute, please see our [Development Guidelines](https://github.com/laristra/flecsph/blob/master/doc/development.md).
 
 - Some references that might be useful for users are listed in [References](https://github.com/laristra/flecsph/wiki/References)
 
