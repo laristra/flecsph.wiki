@@ -2,16 +2,14 @@
 
 ![](https://github.com/laristra/flecsph/blob/master/doc/flecsph_logo_bg.png)
 
-FleCSPH is a multi-physics compact application that implements a smoothed-particle hydrodynamics solver for the solution of Lagrangian problems in various multiphysics problem including hydrodynamics and astrophysics. This wiki page provides detailed description of the project.
+FleCSPH is a multi-physics compact application that exercises [FleCSI](http://laristra.github.io/flecsi/) parallel data structures for tree-based particle methods. In particular, FleCSPH implements a smoothed-particle hydrodynamics (SPH) solver for the solution of Lagrangian problems in astrophysics and cosmology. This wiki page provides description of different aspects of the code to various degree of detail.
 
-FleCSPH is actively developing to enhance capabilities so some of descriptions in here
-also may be changing in time. We provide a static version of instruction for building FleCSPH
-and description of example tests in [here](files/wiki_document.pdf "wiki_document pdf"). 
-However, we recommend to refer descriptions in this wiki page to catch latest information.
+For the latest static version of wiki please refer [here](files/wiki_document.pdf "wiki_document pdf"). 
+However, the static version may not be up-to-date with the wiki, so we recommend to refer to the wiki itself for the most recent updates.
 
 ## Where you should go to find relevant pieces of information?
 
-- Basic information such as building FleCSPH is described in [README](https://github.com/laristra/flecsph/blob/master/README.md).
+- Basic information, such as building and testing FleCSPH is described in [README](https://github.com/laristra/flecsph/blob/master/README.md).
 
 - Detailed information about our implementations and functionalities of FleCSPH is in our [note](files/notes.pdf "note pdf").
 
