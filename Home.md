@@ -23,13 +23,13 @@ However, the static version may not be up-to-date with the wiki, so we recommend
 
 ## Several examples you may want to try
 
-We provide several example tests to understand code structure, how you can run some problems. These examples will demonstrate our functionalities for hydrodynamics and gravity computation. Below link will show detailed descriptions on each example problems. To perform these examples, you must successfully build FleCSPH first. Please follow [README](https://github.com/laristra/flecsph/blob/master/README.md) for building procedure.
+We provide several examples to help starting with FleCSPH. These examples represent typical tests of hydrodynamics and hydrodynamics coupled to gravity. The links below lead to the detailed descriptions for each example. To run these examples, FleCSPH must be built first -- please follow instructions given in our [README](https://github.com/laristra/flecsph/blob/master/README.md) to congifure and build the code.
 
-- [1D Sod shock tube test](https://github.com/laristra/flecsph/wiki/1D-Sod-shock-tubes)
+- [1D Sod shock tube tests](https://github.com/laristra/flecsph/wiki/1D-Sod-shock-tubes)
 
-- [Stellar oscillation](https://github.com/laristra/flecsph/wiki/Stellar-oscillation)
+- [Stellar oscillations](https://github.com/laristra/flecsph/wiki/Stellar-oscillation)
 
-- [Binary white dwarf merger](https://github.com/laristra/flecsph/wiki/Binary-White-Dwarf-Merger)
+- [Binary white dwarf](https://github.com/laristra/flecsph/wiki/Binary-White-Dwarf-Merger)
 
 ## Current Active Contributors
 
