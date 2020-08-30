@@ -1,4 +1,4 @@
-# Welcome to FleCSPH wiki page
+# Welcome to FleCSPH wiki
 
 ![](https://github.com/laristra/flecsph/blob/master/doc/flecsph_logo_bg.png)
 
