@@ -27,7 +27,7 @@ We provide several examples to help starting with FleCSPH. These examples repres
 
 - [1D Sod shock tube tests](https://github.com/laristra/flecsph/wiki/1D-Sod-shock-tubes)
 
-- [Stellar oscillations](https://github.com/laristra/flecsph/wiki/Stellar-oscillation)
+- [Stellar oscillations](https://github.com/laristra/flecsph/wiki/Stellar-oscillations)
 
 - [White Dwarf Binary](https://github.com/laristra/flecsph/wiki/White-Dwarf-Binary)
 
