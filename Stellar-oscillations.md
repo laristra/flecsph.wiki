@@ -25,7 +25,7 @@ To do that, create `initial_n32.par` using below parameters
   sphere_radius = 4.79283e+08
 
   # icosahedra lattice with small perturbations
-  lattice_nx =  32  # particle lattice dimension
+  lattice_nx =  50  # particle lattice dimension
   lattice_type = 3  # 0:rectangular, 1:hcp, 2:fcc, 3:icosahedral
   lattice_perturbation_amplitude = 0.09 # in units of sm. length
 
@@ -85,7 +85,7 @@ After generating initial configuration, we relax this particle configuration. Fi
   relaxation_gamma = 0.0
 
   initial_dt = 1.e-9
-  timestep_cfl_factor = 0.5
+  timestep_cfl_factor = 0.1
 
   out_screen_every = 1
   out_scalar_every = 1
@@ -113,7 +113,7 @@ mpirun -np 1 ./hydro_3d relaxation_n32.par
 Note that you can find `hydro_3d` in your `${PATH_TO_FLECSPH}/flecsph/build/app/drivers` or `${CMAKE_PRE_PATH}/bin` based on your compilation procedure. After successful generation, you will have `wd_relaxation_n32.h5part` file.
 
 After that, we modify the file produced in previous step by overwriting particles pressure
-and internal energies to correspond self-consistent white dwarf model. To do that, create `modify_n32.h5part`
+and internal energies to correspond self-consistent white dwarf model. To do that, create `modify_n32.par`
 using below parameters
 ```
 #
