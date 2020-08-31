@@ -44,7 +44,7 @@ Repeat for the second star configuration.
 ## Relax with WVT driver
 
 Run the WVT relaxation. Select either Diehl or Arth method in the input file. The number of iterations is currently set to 4000. 
-Create `input_star1.par` using below parameters:
+Create `relaxation_wd_wvt.par` using below parameters:
 
 ```
 #
@@ -111,7 +111,7 @@ with the following parameter file, evolution.par:
   initial_data_prefix = "wd_relaxed_m0.45_<########>"
   initial_iteration = 0
 # equation of state 
-  eos_type = "white dwarf"
+  eos_type = "wd"
 # sph kernel
   sph_kernel = "Wendland C6"
   sph_eta = 1.2
@@ -147,7 +147,7 @@ In order to accurately reflect orbital effects on the star's configuration, run 
   initial_data_prefix = "wd_relaxed_m0.45_ev"
   initial_iteration = 0
 # equation of state 
-  eos_type = "white dwarf"
+  eos_type = "wd"
 # sph kernel
   sph_kernel = "Wendland C6"
   sph_eta = 1.2
