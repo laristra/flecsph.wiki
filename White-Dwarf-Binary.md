@@ -4,7 +4,7 @@ The merging of compact objects, such as neutron stars (NSs) and white dwarfs (WD
 
 ## Generate initial data
 
-To set up the system, we begin by initializing two individual stars. For this example, we consider 0.45 and 0.75 solar mass WDs. Provide radial profiles for the WDs with the following normalized columns: r/Rtot, rho*Rtot^3/Mtot, m/Mtot, and (drho/dr)*Rtot^4/Mtot. Radial profile can be found in [here](bwd_files/WD_M0.49_prof.dat "Profile dat") (You can download this file or create 'WD_M0.49_prof.dat' by yourself). 
+To set up the system, we begin by initializing two individual stars. For this example, we consider 0.45 and 0.75 solar mass WDs. Provide radial profiles for the WDs with the following normalized columns: r/Rtot, rho*Rtot^3/Mtot, m/Mtot, and (drho/dr)*Rtot^4/Mtot. Radial profile can be found in [here](bwd_files/WD_M0.49_prof.dat "Profile dat") (You can download this file or create `WD_M0.49_prof.dat` by yourself). 
 Create `input_star1.par` using below parameters:
 
 ```
