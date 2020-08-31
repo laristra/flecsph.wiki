@@ -29,7 +29,7 @@ We provide several examples to help starting with FleCSPH. These examples repres
 
 - [Stellar oscillations](https://github.com/laristra/flecsph/wiki/Stellar-oscillation)
 
-- [Binary white dwarf](https://github.com/laristra/flecsph/wiki/Binary-White-Dwarf-Merger)
+- [White Dwarf Binary](https://github.com/laristra/flecsph/wiki/White-Dwarf-Binary)
 
 ## Current Active Contributors
 
