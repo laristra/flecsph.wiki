@@ -4,7 +4,7 @@ The merging of compact objects, such as neutron stars (NSs) and white dwarfs (WD
 
 ## Generate initial data
 
-To set up the system, we begin by initializing two individual stars. For this example, we consider 0.45 and 0.75 solar mass WDs. Provide radial profiles for the WDs with the following normalized columns: r/Rtot, rho*Rtot^3/Mtot, m/Mtot, and (drho/dr)*Rtot^4/Mtot.
+To set up the system, we begin by initializing two individual stars. For this example, we consider 0.45 and 0.75 solar mass WDs. Provide radial profiles for the WDs with the following normalized columns: r/Rtot, rho*Rtot^3/Mtot, m/Mtot, and (drho/dr)*Rtot^4/Mtot. Radial profile can be found in [here](bwd_files/WD_M0.49_prof.dat "Profile dat") (You can download this file or create `WD_M0.49_prof.dat` by yourself). 
 Create `input_star1.par` using below parameters:
 
 ```
@@ -13,12 +13,12 @@ Create `input_star1.par` using below parameters:
 # Initialization
 # Use ./sedov_3d_generator <this_file>.par
 #
-  initial_data_prefix = "wd_0.45_initial"
+  initial_data_prefix = "wd_0.49_initial"
   # geometry:
   domain_type        = 1                    # 0:box, 1:sphere
-  sphere_radius      = 9.97195636003897e+08
+  sphere_radius      = 9.824616359799e+08 
   density_profile    = "from file"
-  input_density_file = "WD_M0.45_prof.dat"
+  input_density_file = "WD_M0.49_prof.dat"
   # icosahedra lattice with small perturbations
   lattice_nx = 59                          # particle lattice dimension
   lattice_type = 4                         # 0:rectangular, 1:hcp, 2:fcc, 3:icosahedral
@@ -26,8 +26,8 @@ Create `input_star1.par` using below parameters:
   # equation of state type and parameters
   eos_type = "white dwarf"
   # density and pressure for relaxation stage
-  rho_initial = 1.55526386469527e+06
-  pressure_initial = 5.07690366495309e+22
+  rho_initial = 1.822425000000e+06
+  pressure_initial = 6.665335965511e+22
   # since we only need spherical distribution of particles,
   # set Sedov energy to zero
   sedov_blast_energy = 0.0
@@ -53,13 +53,13 @@ Create `relaxation_wd_wvt.par` using below parameters:
 # Use ./wvt_3d <this file>
 #
 # initial data
-  initial_data_prefix = "wd_0.45_initial"
+  initial_data_prefix = "wd_0.49_initial"
   initial_iteration   = 0
   domain_type         = 1                 # 0:box, 1:sphere
-  sphere_radius       = 9.97195636003897e+08
-  rho_initial         = 1.55526386469527e+06
+  sphere_radius       = 9.824616359799e+08
+  rho_initial         = 1.822425000000e+06
   density_profile     = "from file"
-  input_density_file  = "WD_M0.45_prof.dat"
+  input_density_file  = "WD_M0.49_prof.dat"
 # evolution
   final_iteration     = 4000
   adaptive_timestep   = false
@@ -67,7 +67,7 @@ Create `relaxation_wd_wvt.par` using below parameters:
   out_screen_every = 1
   out_scalar_every = 10
   out_h5data_every = 20
-  output_h5data_prefix = "wvt_wd_relaxed_m0.45" 
+  output_h5data_prefix = "wvt_wd_relaxed_m0.49" 
 # eos
   eos_type = "no eos"
 # sph
@@ -83,7 +83,7 @@ Create `relaxation_wd_wvt.par` using below parameters:
   wvt_convergence_point = 0.1
   wvt_h_ngb = true
   wvt_cool_down = 0
-  wvt_radius = 9.97195636003897e+08.      # if problems occur at the edge, reduce to less than total star radius
+  wvt_radius = 9.824616359799e+08.      # if problems occur at the edge, reduce to less than total star radius
 ```
 Using this, we can generate initial data with the following command
 ```
@@ -108,7 +108,7 @@ with the following parameter file, evolution.par:
 # run by ./newtonian_3d <this_file>
 #
 # initial data 
-  initial_data_prefix = "wd_relaxed_m0.45_<########>"
+  initial_data_prefix = "wd_relaxed_m0.49_<########>"
   initial_iteration = 0
 # equation of state 
   eos_type = "wd"
@@ -126,7 +126,7 @@ with the following parameter file, evolution.par:
   out_screen_every = 10
   out_scalar_every = 10
   out_h5data_every = 20
-  output_h5data_prefix = "wd_relaxed_m0.45_ev"
+  output_h5data_prefix = "wd_relaxed_m0.49_ev"
 # gravity related parameters:
   enable_fmm = yes
   fmm_macangle = 0.8
@@ -144,7 +144,7 @@ In order to accurately reflect orbital effects on the star's configuration, run 
 # run by ./newtonian_3d <this_file>
 #
 # initial data 
-  initial_data_prefix = "wd_relaxed_m0.45_ev"
+  initial_data_prefix = "wd_relaxed_m0.49_ev"
   initial_iteration = 0
 # equation of state 
   eos_type = "wd"
@@ -162,7 +162,7 @@ In order to accurately reflect orbital effects on the star's configuration, run 
   out_screen_every = 20
   out_scalar_every = 20
   out_h5data_every = 100
-  output_h5data_prefix = "wd_relaxed_m0.45_roche"
+  output_h5data_prefix = "wd_relaxed_m0.49_roche"
 # gravity related parameters:
   enable_fmm = yes
   fmm_macangle = 0.8
@@ -170,7 +170,7 @@ In order to accurately reflect orbital effects on the star's configuration, run 
 # eforce parameters:
   external_force_type = "orbit"
   mass_neutron_star   = 1.4913525e33  # companion star
-  mass_white_dwarf    = 8.9479575e32  # primary star
+  mass_white_dwarf    = 9.916419542156e32  # primary star
   orbital_separation  = 3.064070749e9 # choose orbital separation
 ```
 Run this with the following command:
@@ -182,7 +182,7 @@ Once you confirm that the star has relaxed into its Roche potential, you can ext
 ## Create binary file
 Run the following python script to place these stars into a binary. Requirements: make_binary_system.py (in flecsph/tools), star_1.h5part, star_2.h5part.
 ```
-python make_binary_system.py -f <star1.h5part> <star1.h5part> -a <orbital separation in cm>
+python make_binary_system.py -f <star1.h5part> <star2.h5part> -a <orbital separation in cm>
 ```
 `make_binary_system.py` can be found in `tools` directory. After successful generation, you will have
 `binary.h5aprt`
