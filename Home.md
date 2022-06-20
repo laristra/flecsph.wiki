@@ -36,11 +36,16 @@ We provide several examples to help starting with FleCSPH. These examples repres
 Julien Loiseau, Applied Computer Science Group (CCS-7), Los Alamos National Laboratory\
 Hyun Lim, The Computational Physics and Method Group (CCS-2), Los Alamos National Laboratory\
 Mark Alexander Randolph Kaltenborn, Department of Physics, The George Washington University and CCS-2, Los Alamos National Laboratory\
-Oleg Korobkin, CCS-7, Los Alamos National Laboratory\
+Oleg Korobkin, Applied Mathematics and Plasma Physics Group (T-5), Los Alamos National Laboratory\
 Christopher M. Mauney, HPC Environments Group, Los Alamos National Laboratory\
 Irina Sagert, CCS-2, Los Alamos National Laboratory\
-Wesley P. Even, CCS-2, Los Alamos National Laboratory\
-Benjamin K. Bergen, CCS-7, Los Alamos National Laboratory
+Wesley P. Even, T-5, Los Alamos National Laboratory\
+Leon Tong, T-5, Los Alamos National Laboratory \
+Michael Falato, CCS-2, Los Alamos National Laboratory
+
+## Previous Contributors
+Benjamin K. Bergen, CCS-7, Los Alamos National Laboratory\
+Bing-Jyun Tsao, The University of Texas at Austin
 
 ## Contacts
 If you have any more questions or concerns regarding FleCSPH, please contact our support email via flecsph-support@lanl.gov. 
